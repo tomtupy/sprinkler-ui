@@ -1,7 +1,7 @@
 import { ApolloClient, InMemoryCache, gql } from '@apollo/client';
 
 export const client = new ApolloClient({
-  uri: import.meta.env.VITE_API_URL || 'http://192.168.0.62:8080/graphql',
+  uri: '/graphql',
   cache: new InMemoryCache(),
 });
 
